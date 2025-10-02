@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "nombre": "Mojojoy asado",
+    "ingredientes": [
+      "Mojojoy (larva de escarabajo amazónico)",
+      "Sal",
+      "Aceite vegetal",
+      "Limón"
+    ],
+    "ubicacion": "Amazonas, Leticia",
+    "imagen": "1.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Pirarucú a la brasa",
+    "ingredientes": [
+      "Filete de pirarucú",
+      "Ajo",
+      "Sal",
+      "Limón",
+      "Aceite de achiote"
+    ],
+    "ubicacion": "Amazonas, Puerto Nariño",
+    "imagen": "2.jpg"
+
+  },
+  {
+    "id": "3",
+    "nombre": "Casabe de yuca",
+    "ingredientes": [
+      "Yuca brava",
+      "Agua"
+    ],
+    "ubicacion": "Amazonas, comunidades indígenas",
+    "imagen": "3.jpg"
+   },
+  {
+    "id": "4",
+    "nombre": "Tucupí con pescado",
+    "ingredientes": [
+      "Caldo de tucupí (extracto de yuca brava fermentada)",
+      "Pescado amazónico",
+      "Ají negro",
+      "Hierbas de la región"
+    ],
+    "ubicacion": "Amazonas",
+    "imagen": "4.jpg"
+  }
+]
