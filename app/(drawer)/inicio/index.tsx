@@ -22,6 +22,7 @@ export default function RegionesScreen() {
 
   if (!fontsLoaded) return null;
 
+  //JSON NECSITA UN NOMBRE DE CONST PARA PONER IMAGENES
   return (
     <View style={styles.container}>
       {/* Header */}
@@ -32,7 +33,7 @@ export default function RegionesScreen() {
       <Text style={styles.subtitle}>
         Encuentra todas las recetas tradicionales de la región amazónica 🌿🍲
       </Text>
-
+    
       {/* Botón */}
       <TouchableOpacity
         style={styles.button}

@@ -2,7 +2,7 @@ import { useRouter } from "expo-router";
 import React from "react";
 import { FlatList, Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 // importa el json desde fuera de app (ajusta ruta según tu estructura)
-import recetas from "../../../../storage/recetasAmazonicas.json";
+import { recetas } from "@/storage/recetas.store";
 
 export default function RecetasScreen() {
   const router = useRouter();
